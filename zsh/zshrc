@@ -1,0 +1,22 @@
+# Source this file before loading Oh My Zsh.
+ZSH_THEME="burnt-orange"
+
+plugins=(
+  git
+  fzf-z
+  zsh-autosuggestions
+  history-substring-search
+  sudo
+  extract
+  colored-man-pages
+  zsh-syntax-highlighting
+)
+
+# Match live command highlighting to the burnt-orange prompt.
+typeset -gA ZSH_HIGHLIGHT_STYLES
+ZSH_HIGHLIGHT_STYLES[path]='fg=166,underline'
+ZSH_HIGHLIGHT_STYLES[autodirectory]='fg=214,bold'
+ZSH_HIGHLIGHT_STYLES[suffix-alias]='fg=208,bold'
+ZSH_HIGHLIGHT_STYLES[precommand]='fg=208,bold'
+ZSH_HIGHLIGHT_STYLES[single-hyphen-option]='fg=161,bold'
+ZSH_HIGHLIGHT_STYLES[double-hyphen-option]='fg=161,bold'
