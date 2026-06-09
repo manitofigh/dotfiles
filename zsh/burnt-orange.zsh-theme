@@ -4,19 +4,19 @@ burnt_orange_prompt_path() {
   local current="${display_path:t}"
 
   if [[ "$display_path" == "/" ]]; then
-    print -nr -- "%B%F{166}/%f%b"
+    print -nr -- "%B%F{#dedbd4}/%f%b"
     return
   fi
 
   if [[ "$parent" != "." ]]; then
     if [[ "$parent" == "/" ]]; then
-      print -nr -- "%F{245}/%f"
+      print -nr -- "%F{#dedbd4}/%f"
     else
-      print -nr -- "%F{245}${parent//\%/%%}/%f"
+      print -nr -- "%F{#dedbd4}${parent//\%/%%}/%f"
     fi
   fi
 
-  print -nr -- "%B%F{166}${current//\%/%%}%f%b"
+  print -nr -- "%B%F{#dedbd4}${current//\%/%%}%f%b"
 }
 
 PROMPT=$'%F{179}%n%f%F{245}@%f%F{179}%m%f %(?.%F{70}✓%f.%F{203}×%f) $(burnt_orange_prompt_path)$(git_prompt_info)\n%B%F{202}>%f%b '
