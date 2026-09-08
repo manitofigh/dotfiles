@@ -3,6 +3,7 @@ ZSH_THEME="burnt-orange"
 
 plugins=(
   git
+  z # Supplies directory history to fzf-z.
   fzf-z
   zsh-autosuggestions
   history-substring-search
